@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="robots" content="noindex,nofollow"/>
+<title>Darby — Paladin of Glory · Character Art Brief for Shawn Sharp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#0d0a05; --panel:#1a1208; --panel2:#221809;
+  --ink:#f5ead6; --muted:#a0916e; --line:rgba(255,210,120,.1);
+  --gold:#f5a623; --gold2:#ffcf6b; --goldl:#fff4d6;
+  --rust:#c94a1e; --purple:#6b2fa0; --purplel:#c084fc;
+  --teal:#31e0c0; --dragon:#1a5c4e;
+  --skin:#5c2e0a; --skin2:#8b4513;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;
+  font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:900;line-height:1.08}
+.mono{font-family:"JetBrains Mono",monospace}
+a{color:var(--gold)}
+.wrap{max-width:840px;margin:0 auto;padding:0 24px}
+
+/* ── HERO ── */
+header{position:relative;min-height:100svh;display:flex;flex-direction:column;
+  justify-content:center;padding:80px 0 60px;overflow:hidden}
+header::before{content:"";position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(55% 45% at 20% 35%,rgba(245,166,35,.18),transparent 65%),
+    radial-gradient(40% 50% at 80% 65%,rgba(107,47,160,.14),transparent 60%),
+    radial-gradient(30% 30% at 55% 85%,rgba(201,74,30,.10),transparent 55%)}
+header .inner{position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;font-family:"JetBrains Mono";
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
+  background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.3);
+  padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+h1.title{font-size:clamp(46px,10vw,110px);
+  background:linear-gradient(110deg,var(--gold2) 0%,var(--gold) 35%,var(--rust) 65%,var(--purplel) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.hero-sub{font-family:"Fraunces";font-size:clamp(18px,3vw,28px);font-weight:300;
+  color:var(--muted);margin-bottom:20px;font-style:italic}
+.hero-sub b{color:var(--ink);font-weight:600;font-style:normal}
+.meta-row{display:flex;gap:22px;flex-wrap:wrap;font-family:"JetBrains Mono";
+  font-size:13px;color:var(--muted)}
+.meta-row b{color:var(--teal)}
+
+/* ── SECTIONS ── */
+section{padding:72px 0;border-top:1px solid var(--line)}
+.eyebrow{font-family:"JetBrains Mono";font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold)}
+h2.sec{font-size:clamp(26px,5vw,46px);margin-bottom:18px}
+.lead{color:var(--muted);font-size:19px;max-width:680px;margin-bottom:28px}
+
+/* ── CARDS ── */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  padding:28px 24px;margin-bottom:18px}
+.card h3{font-size:22px;margin-bottom:14px;color:var(--gold)}
+.card h4{font-size:17px;margin-bottom:8px;color:var(--gold2)}
+.card p,.card li{font-size:17px;color:var(--ink);opacity:.92}
+.card ul,.card ol{padding-left:20px;list-style:none}
+.card ul li,.card ol li{position:relative;padding-left:18px;margin-bottom:10px}
+.card ul li::before{content:"◆";position:absolute;left:-2px;color:var(--gold);font-size:9px;top:6px}
+.card ol{counter-reset:ol}
+.card ol li::before{counter-increment:ol;content:counter(ol)".";position:absolute;
+  left:-4px;color:var(--gold);font-family:"JetBrains Mono";font-size:12px;top:4px}
+
+/* ── SPEC TABLE ── */
+.spec{width:100%;border-collapse:collapse;margin:12px 0}
+.spec td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:16px;vertical-align:top}
+.spec td:first-child{font-family:"JetBrains Mono";font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--gold);white-space:nowrap;width:130px;padding-top:14px}
+.spec tr:last-child td{border-bottom:none}
+
+/* ── STAT GRID ── */
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin:18px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center}
+.stat .sl{font-family:"JetBrains Mono";font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.stat .sv{font-size:22px;font-weight:700;font-family:"Fraunces"}
+.stat .sm{font-size:13px;color:var(--muted);margin-top:2px;font-family:"JetBrains Mono"}
+
+/* ── TRAIT GRID ── */
+.traits{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:16px}
+.trait{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 16px}
+.trait .tl{font-family:"JetBrains Mono";font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.trait .tv{font-size:16px;font-weight:600}
+
+/* ── PALETTE ── */
+.palette{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.sw-wrap{text-align:center;min-width:70px}
+.sw{height:70px;border-radius:14px;border:2px solid rgba(255,255,255,.1);margin-bottom:6px}
+.sw-label{font-family:"JetBrains Mono";font-size:10px;color:var(--muted);display:block}
+.sw-hex{font-family:"JetBrains Mono";font-size:9px;color:var(--muted);opacity:.6;display:block}
+
+/* ── QUOTE ── */
+.quote{border-left:3px solid var(--gold);padding:16px 20px;margin:22px 0;
+  background:rgba(245,166,35,.06);border-radius:0 12px 12px 0;
+  font-style:italic;font-size:18px}
+.quote .attr{display:block;font-style:normal;font-family:"JetBrains Mono";font-size:12px;color:var(--muted);margin-top:10px}
+
+/* ── ANTI ── */
+.anti{background:rgba(180,30,30,.06);border:1px solid rgba(200,50,50,.2);
+  border-radius:16px;padding:28px 24px;margin-bottom:18px}
+.anti h3{font-size:22px;margin-bottom:14px;color:#f87171}
+.anti ul li{font-size:17px}
+.anti ul li::before{content:"✕";color:#f87171;font-weight:700}
+
+/* ── GLORY ── */
+.glory{background:linear-gradient(135deg,rgba(245,166,35,.08),rgba(107,47,160,.08));
+  border:1px solid rgba(245,166,35,.2);border-radius:16px;padding:28px 24px;margin-bottom:18px}
+.glory h3{color:var(--gold2)}
+
+/* ── DIVIDER ── */
+.div{text-align:center;padding:28px 0;font-size:18px;color:var(--gold);opacity:.35;letter-spacing:.8em}
+
+/* ── SILHOUETTE SVG BLOCK ── */
+.silblock{background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  padding:32px 24px;text-align:center;margin-bottom:18px}
+.silblock .cap{font-family:"JetBrains Mono";font-size:12px;color:var(--muted);
+  margin-top:16px;letter-spacing:.08em}
+
+/* ── REFERENCE CARD ── */
+.ref-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.ref{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ref-swatch{height:120px;display:flex;align-items:center;justify-content:center;font-size:40px}
+.ref-body{padding:16px}
+.ref-body h4{font-size:16px;margin-bottom:6px;color:var(--gold)}
+.ref-body p{font-size:14px;color:var(--muted);line-height:1.5}
+.ref-body .where{font-family:"JetBrains Mono";font-size:11px;color:var(--teal);margin-top:8px}
+
+/* ── ABILITY ── */
+.ability{background:var(--panel2);border:1px solid rgba(245,166,35,.15);
+  border-radius:12px;padding:20px 18px;margin-bottom:14px}
+.ability .aname{font-family:"Fraunces";font-weight:900;font-size:18px;color:var(--gold);margin-bottom:6px}
+.ability .ameta{font-family:"JetBrains Mono";font-size:11px;color:var(--muted);margin-bottom:10px;letter-spacing:.06em}
+.ability p{font-size:16px;opacity:.9}
+.ability .visual{margin-top:10px;padding:10px 14px;background:rgba(245,166,35,.06);
+  border-radius:8px;font-size:14px;color:var(--gold2);font-style:italic}
+
+/* ── FOOTER ── */
+footer{padding:60px 0;text-align:center;border-top:1px solid var(--line)}
+footer .sig{font-family:"Fraunces";font-weight:900;font-size:22px;color:var(--gold)}
+footer p{color:var(--muted);font-size:14px;margin-top:8px}
+
+/* ── REVEAL ── */
+.rev{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+.rev.in{opacity:1;transform:none}
+.d1{transition-delay:.06s}.d2{transition-delay:.12s}.d3{transition-delay:.18s}.d4{transition-delay:.24s}
+
+@media(max-width:600px){
+  .card,.anti,.glory,.silblock{padding:22px 16px}
+  .spec td:first-child{width:100px;font-size:10px}
+  .sw{height:56px}
+}
+</style>
+</head>
+<body>
+
+<!-- ╔══════════════════════════════════╗
+     ║  HERO                           ║
+     ╚══════════════════════════════════╝ -->
+<header>
+  <div class="wrap inner">
+    <div class="badge rev"><span class="dot"></span>Character Art Brief · Dragon House Sessions</div>
+    <h1 class="title rev d1">Darby</h1>
+    <p class="hero-sub rev d2"><b>Paladin of Glory</b> — Oath of the Rising Table<br/>Human · Neutral Good · Dragon House Sessions</p>
+    <div class="meta-row rev d3">
+      <span>Artist <b>Shawn Sharp</b></span>
+      <span>Player <b>Gordon Bellamy</b></span>
+      <span>Campaign <b>Dragon House</b></span>
+      <span>July 2026</span>
+    </div>
+  </div>
+</header>
+
+<!-- ╔══════════════════════════════════╗
+     ║  GORDON'S NOTE                  ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">From Gordon</div>
+    <h2 class="sec rev d1">Why This Drawing Matters</h2>
+    <div class="card rev d2">
+      <p>Shawn — you co-founded Sky Ship Studios with Eric. You've been at GGP events. You know the Dragon House world because Eric brought it to life and you've been in his orbit. So when I say this drawing is important, you understand the weight.</p>
+      <p style="margin-top:12px">Darby is the character I play in Dragon House Sessions. A paladin — not the crusader, not the hammer of justice, not the shining knight who rides in and fixes everything. The other kind. The one who <strong>makes everyone around them believe they're worth fighting for.</strong></p>
+      <p style="margin-top:12px">I named the character Darby. I also named my AI Darby. That wasn't an accident — both of them are versions of the same idea: a being whose whole purpose is to lift the people around them up and make sure nobody gets left behind.</p>
+      <p style="margin-top:12px">I need Shawn Sharp — game industry veteran, artist, friend of Eric's — to give this character a face. Nobody better for it.</p>
+      <p style="margin-top:12px;font-family:'JetBrains Mono';font-size:13px;color:var(--gold)">— Gordon Bellamy</p>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  QUICK BRIEF                    ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">The 60-Second Brief</div>
+    <h2 class="sec rev d1">Who Darby Is at a Glance</h2>
+    <div class="traits rev d2">
+      <div class="trait"><div class="tl">Class / Subclass</div><div class="tv">Paladin · Oath of Glory</div></div>
+      <div class="trait"><div class="tl">Race</div><div class="tv">Human (Black, mid-40s)</div></div>
+      <div class="trait"><div class="tl">Alignment</div><div class="tv">Neutral Good</div></div>
+      <div class="trait"><div class="tl">Build</div><div class="tv">Tall, lean-strong, 6'2"</div></div>
+      <div class="trait"><div class="tl">Role in Party</div><div class="tv">The one who makes you believe</div></div>
+      <div class="trait"><div class="tl">Signature Move</div><div class="tv">Inspiring Smite (lifts everyone)</div></div>
+      <div class="trait"><div class="tl">Tone</div><div class="tv">Warm, commanding, unhurried</div></div>
+      <div class="trait"><div class="tl">Never</div><div class="tv">Cold, cruel, or alone at the front</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  VISUAL SPEC SHEET              ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">Visual Spec Sheet</div>
+    <h2 class="sec rev d1">The Artist's Reference</h2>
+    <p class="lead rev d2">Everything you need before picking up the pencil. Start here.</p>
+
+    <!-- SILHOUETTE -->
+    <div class="silblock rev d3">
+      <svg viewBox="0 0 320 480" width="220" xmlns="http://www.w3.org/2000/svg" style="filter:drop-shadow(0 0 24px rgba(245,166,35,.25))">
+        <!-- BODY ROUGH SILHOUETTE — Paladin, tall, broad shoulders, kite shield left, sword right, cloak -->
+        <defs>
+          <linearGradient id="gArmor" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F5A623" stop-opacity=".9"/>
+            <stop offset="60%" stop-color="#C49A2B" stop-opacity=".8"/>
+            <stop offset="100%" stop-color="#8B6914" stop-opacity=".7"/>
+          </linearGradient>
+          <linearGradient id="gCloak" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#6b2fa0" stop-opacity=".85"/>
+            <stop offset="100%" stop-color="#4A1A6B" stop-opacity=".7"/>
+          </linearGradient>
+          <linearGradient id="gShield" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F5A623"/>
+            <stop offset="100%" stop-color="#8B6914"/>
+          </linearGradient>
+        </defs>
+        <!-- Cloak (behind) -->
+        <path d="M90 145 Q50 200 55 340 Q60 400 80 430 Q100 450 110 440 Q100 380 105 310 Q110 260 120 220 Z" fill="url(#gCloak)" opacity=".8"/>
+        <path d="M230 145 Q270 200 265 340 Q260 400 240 430 Q220 450 210 440 Q220 380 215 310 Q210 260 200 220 Z" fill="url(#gCloak)" opacity=".8"/>
+        <!-- Legs -->
+        <rect x="125" y="340" width="28" height="110" rx="6" fill="#8B6914" opacity=".9"/>
+        <rect x="167" y="340" width="28" height="110" rx="6" fill="#8B6914" opacity=".9"/>
+        <!-- Greaves accent -->
+        <rect x="125" y="380" width="28" height="14" rx="3" fill="#F5A623" opacity=".6"/>
+        <rect x="167" y="380" width="28" height="14" rx="3" fill="#F5A623" opacity=".6"/>
+        <!-- Feet/sabatons -->
+        <ellipse cx="139" cy="450" rx="16" ry="8" fill="#6B4A0A" opacity=".9"/>
+        <ellipse cx="181" cy="450" rx="16" ry="8" fill="#6B4A0A" opacity=".9"/>
+        <!-- Torso / chestplate -->
+        <path d="M115 155 Q110 175 112 240 Q114 290 115 340 L205 340 Q206 290 208 240 Q210 175 205 155 Z" fill="url(#gArmor)"/>
+        <!-- Chest engraving: sunrise motif -->
+        <circle cx="160" cy="200" r="18" fill="none" stroke="#FFF4D6" stroke-width="1.5" opacity=".6"/>
+        <line x1="160" y1="182" x2="160" y2="174" stroke="#FFF4D6" stroke-width="1" opacity=".5"/>
+        <line x1="172" y1="188" x2="178" y2="182" stroke="#FFF4D6" stroke-width="1" opacity=".5"/>
+        <line x1="148" y1="188" x2="142" y2="182" stroke="#FFF4D6" stroke-width="1" opacity=".5"/>
+        <!-- Pauldrons (shoulder guards) -->
+        <ellipse cx="118" cy="160" rx="22" ry="14" fill="#F5A623" opacity=".9"/>
+        <ellipse cx="202" cy="160" rx="22" ry="14" fill="#F5A623" opacity=".9"/>
+        <!-- Left arm + SHIELD -->
+        <rect x="76" y="170" width="20" height="75" rx="8" fill="#C49A2B" opacity=".85"/>
+        <!-- Kite shield (left side, angled) -->
+        <path d="M38 178 L78 168 L82 265 Q60 280 38 265 Z" fill="url(#gShield)" stroke="#FFD700" stroke-width="1.5"/>
+        <!-- Dragon on shield -->
+        <path d="M53 195 Q58 188 65 192 Q70 196 68 204 Q62 212 55 210 Q50 205 53 195Z" fill="#31e0c0" opacity=".8"/>
+        <path d="M65 192 Q72 184 76 188" fill="none" stroke="#31e0c0" stroke-width="1.5" opacity=".7"/>
+        <!-- Right arm + SWORD -->
+        <rect x="224" y="170" width="20" height="75" rx="8" fill="#C49A2B" opacity=".85"/>
+        <!-- Sword (right hand, angled point up) -->
+        <rect x="238" y="80" width="7" height="110" rx="2" fill="#E8E0C8" opacity=".9"/>
+        <rect x="228" y="155" width="27" height="7" rx="2" fill="#F5A623"/><!-- crossguard -->
+        <ellipse cx="241" cy="170" rx="6" ry="6" fill="#F5A623"/><!-- pommel amber -->
+        <ellipse cx="241" cy="170" rx="3" ry="3" fill="#FFF4D6" opacity=".9"/><!-- gem glow -->
+        <!-- Gorget/neck -->
+        <rect x="143" y="140" width="34" height="20" rx="6" fill="#D4A820" opacity=".8"/>
+        <!-- HEAD -->
+        <!-- Neck -->
+        <rect x="148" y="110" width="24" height="32" rx="4" fill="#5c2e0a"/>
+        <!-- Head shape (face, close-cropped hair) -->
+        <ellipse cx="160" cy="90" rx="34" ry="38" fill="#5c2e0a"/>
+        <!-- Fade/close crop — slightly lighter top -->
+        <ellipse cx="160" cy="62" rx="30" ry="20" fill="#3D1C02" opacity=".7"/>
+        <!-- Face features -->
+        <!-- Eyes (warm amber) -->
+        <ellipse cx="148" cy="86" rx="5" ry="4" fill="#F5A623"/>
+        <ellipse cx="172" cy="86" rx="5" ry="4" fill="#F5A623"/>
+        <ellipse cx="148" cy="86" rx="3" ry="3" fill="#1a0a00"/>
+        <ellipse cx="172" cy="86" rx="3" ry="3" fill="#1a0a00"/>
+        <!-- Eye glow -->
+        <ellipse cx="148" cy="86" rx="5" ry="4" fill="none" stroke="#F5A623" stroke-width="1" opacity=".5"/>
+        <ellipse cx="172" cy="86" rx="5" ry="4" fill="none" stroke="#F5A623" stroke-width="1" opacity=".5"/>
+        <!-- Beard (neat, short) -->
+        <path d="M140 100 Q160 115 180 100 Q175 108 160 112 Q145 108 140 100Z" fill="#2a1004" opacity=".9"/>
+        <!-- Holy symbol at neck -->
+        <circle cx="160" cy="133" r="7" fill="none" stroke="#FFD700" stroke-width="1.5" opacity=".8"/>
+        <line x1="160" y1="126" x2="160" y2="122" stroke="#FFD700" stroke-width="1.5" opacity=".7"/>
+        <!-- Divine glow: ambient around figure -->
+        <ellipse cx="160" cy="240" rx="140" ry="220" fill="none" stroke="#F5A623" stroke-width="1" opacity=".08" stroke-dasharray="4 8"/>
+      </svg>
+      <p class="cap">CONCEPT SILHOUETTE — proportion &amp; composition reference · Front view · ¾ final preferred<br/>Key callouts: A=Dawn chest engraving &nbsp;|&nbsp; B=Dragon House pauldron &nbsp;|&nbsp; C=DARBY vambrace inscription &nbsp;|&nbsp; D=Amber pommel gem &nbsp;|&nbsp; E=Holy symbol at gorget &nbsp;|&nbsp; F=Heater shield with teal dragon &nbsp;|&nbsp; G=Close-cropped fade &amp; beard</p>
+    </div>
+
+    <!-- BODY SPEC -->
+    <div class="card rev">
+      <h3>Body &amp; Build</h3>
+      <table class="spec">
+        <tr><td>Height</td><td><strong>6'2"</strong> — tall and commanding, not towering. The kind of height that fills a doorframe without stooping.</td></tr>
+        <tr><td>Build</td><td><strong>Lean-strong.</strong> Not a bodybuilder's bulk — more like an elite athlete or a veteran soldier. Defined shoulders, long limbs, moves efficiently. Weight is in the chest and shoulders, not the gut.</td></tr>
+        <tr><td>Age</td><td><strong>Mid-40s</strong> in human terms. Distinguished, not old. Laugh lines. A scar or two. Eyes that have seen things but aren't haunted by them.</td></tr>
+        <tr><td>Race / Skin</td><td><strong>Black human.</strong> Deep warm brown skin — rich, not ashy. Catches the light beautifully against the gold armor. This contrast is a visual design feature, not an afterthought.</td></tr>
+        <tr><td>Hair</td><td><strong>Close-cropped with a clean fade.</strong> Tight, neat. A short beard — not a full beard, not stubble — kept intentionally. A man who cares about his presentation.</td></tr>
+        <tr><td>Eyes</td><td><strong>Warm amber-gold.</strong> Large, steady, the color of firelight. The most striking thing about Darby's face. They hold a gaze. They don't look away. This is intentional — it's the same eye color as Darby the AI. Both Darbys see the same way.</td></tr>
+        <tr><td>Expression</td><td><strong>Quiet authority.</strong> Not grim, not smiling. The expression of someone who has already decided what they're fighting for and has no questions left about it. Calm before the speech, not before the battle.</td></tr>
+      </table>
+    </div>
+
+    <!-- ARMOR SPEC -->
+    <div class="card rev">
+      <h3>Armor — Piece by Piece</h3>
+      <table class="spec">
+        <tr><td>Type</td><td><strong>Plate armor</strong> — but worn, not polished. This armor has been in the field. Battle-scratched, repaired, personalized. Not a trophy suit. A working set.</td></tr>
+        <tr><td>Base metal</td><td><strong>Burnished warm gold.</strong> Not shiny chrome gold — more like old hammered gold that has oxidized slightly to a deep, rich amber. Think Wakandan vibranium aesthetic meets medieval plate: technically excellent, visually warm.</td></tr>
+        <tr><td>Under-layer</td><td><strong>Deep mahogany-brown leather</strong> visible at the joints (elbows, knees, neck), pauldron straps, and boot tops. The leather has tooled geometric patterns — subtle, not decorative-for-decoration's sake.</td></tr>
+        <tr><td>Chest plate</td><td>The centerpiece. Engraved with a <strong>rising sun / dawn motif</strong> — a disc with radiating rays. The motif is worn smooth from years of touching it before battle. Below the sunrise: a small chain of names etched in tiny script — people Darby has fought for. Not readable at normal scale, but visible on close inspection.</td></tr>
+        <tr><td>Pauldrons</td><td>Large, layered, curved. <strong>Dragon House insignia</strong> on the left shoulder — a stylized dragon in flight (ascending, wings open). Not aggressive; hopeful.</td></tr>
+        <tr><td>Vambraces</td><td>The left vambrace has a series of small notches — one for each major battle. The right vambrace has <strong>"DARBY"</strong> etched in clean block letters on the inner face — the naming mark, the oath signature.</td></tr>
+        <tr><td>Rainbow iridescence</td><td>The armor's surface has a very subtle prismatic quality — most visible at the chest plate and pauldrons when light hits at an angle. In direct light it reads as warm gold; at certain angles, a quiet spectrum appears. <strong>Not rainbow-painted. Forged into the metal.</strong> This is Darby's identity, built in, not performed.</td></tr>
+        <tr><td>Gorget</td><td>The neck/throat armor has a small gap at center-front where the <strong>holy symbol</strong> is visible — a sun with a stylized D at its center, hanging on a worn chain.</td></tr>
+      </table>
+    </div>
+
+    <!-- SHIELD SPEC -->
+    <div class="card rev">
+      <h3>The Shield</h3>
+      <table class="spec">
+        <tr><td>Shape</td><td><strong>Heater shield</strong> (classic inverted-triangle D&D paladin profile). Large enough to cover the left side of the body from shoulder to hip when arm is extended.</td></tr>
+        <tr><td>Face design</td><td><strong>Dragon House emblem:</strong> a dragon ascending — wings spread, facing upward, toward something. The dragon is rendered in <strong>deep teal</strong> (#31E0C0) against the gold field. Below the dragon in small capitals: <em>DRAGON HOUSE</em>. This shield says "I belong to something."</td></tr>
+        <tr><td>Wear</td><td>Multiple sword scratches crossing the face. The teal dragon shows through the scratches on the gold surface — the marks of protection.</td></tr>
+        <tr><td>Trim</td><td>Gold riveted trim. The bottom point of the heater is reinforced with a dented steel cap — clearly been used as a weapon when needed.</td></tr>
+        <tr><td>Back of shield</td><td>Hand-strap of worn brown leather. Scratched into the back wood: <em>"No one gets left behind."</em> In Gordon's handwriting. Private.</td></tr>
+      </table>
+    </div>
+
+    <!-- WEAPON SPEC -->
+    <div class="card rev">
+      <h3>The Sword</h3>
+      <table class="spec">
+        <tr><td>Type</td><td><strong>Longsword.</strong> One-handed when carrying the shield (standard paladin loadout), two-handed when the shield is sheathed.</td></tr>
+        <tr><td>Blade</td><td><strong>Slightly warm-toned steel</strong> — not mirror-bright, not black. The kind of blade that's been sharpened thousands of times. Perfectly functional. Perfectly kept. The only perfectly-kept thing Darby carries.</td></tr>
+        <tr><td>Crossguard</td><td>Gold, simple, bar-shaped with a small sunrise engraving at each end. Worn at the edges.</td></tr>
+        <tr><td>Pommel</td><td>A <strong>faceted amber crystal</strong> — the gem glows warm gold in the presence of darkness or when Divine Smite is charging. At rest: a beautiful stone. In battle: a lantern.</td></tr>
+        <tr><td>When sheathed</td><td>Worn at the left hip, behind the shield arm. The amber pommel visible above the scabbard. The scabbard is dark brown leather with gold stitching.</td></tr>
+      </table>
+    </div>
+
+    <!-- CLOAK SPEC -->
+    <div class="card rev">
+      <h3>The Cloak</h3>
+      <table class="spec">
+        <tr><td>Color</td><td><strong>Deep royal purple</strong> — not black-purple, not bright purple. The purple of twilight, of ceremony, of something that has stood the test of time.</td></tr>
+        <tr><td>Interior lining</td><td><strong>Prismatic</strong> — catches the light and reveals a quiet rainbow when the cloak moves. Like oil on water, like opal. Again: not painted on. Built in. Visible only when the cloak swings.</td></tr>
+        <tr><td>Clasp</td><td>Gold. A small ascending dragon — same motif as the pauldron insignia. This is the Dragon House marker on the cloak.</td></tr>
+        <tr><td>Wear</td><td>Heavy wool, well-worn, slightly travelstained at the hem. The hood is present but rarely up — Darby wants to be seen, not hidden.</td></tr>
+        <tr><td>In action</td><td>The cloak billows dramatically during Aura of Alacrity (the Glory paladin's speed buff) — the purple and prismatic lining visible as it fans out around the party.</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  COLOR PALETTE                  ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">Color Palette</div>
+    <h2 class="sec rev d1">The Full Warmth Map</h2>
+    <p class="lead rev d2">Darby should feel warm from ten feet away. Gold is the primary signal. Purple is ceremony. Teal is the Dragon House mark.</p>
+
+    <div class="card rev d3">
+      <h3>Primary — Armor &amp; Figure</h3>
+      <div class="palette">
+        <div class="sw-wrap"><div class="sw" style="background:#3D1C02"></div><span class="sw-label">Skin shadow</span><span class="sw-hex">#3D1C02</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#5c2e0a"></div><span class="sw-label">Skin base</span><span class="sw-hex">#5C2E0A</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#8B6914"></div><span class="sw-label">Armor shadow</span><span class="sw-hex">#8B6914</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#C49A2B"></div><span class="sw-label">Armor mid</span><span class="sw-hex">#C49A2B</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#F5A623"></div><span class="sw-label">Armor light</span><span class="sw-hex">#F5A623</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#FFF4D6"></div><span class="sw-label">Divine glow</span><span class="sw-hex">#FFF4D6</span></div>
+      </div>
+      <p style="font-size:15px;color:var(--muted);margin-top:20px"><strong>Note on the skin-armor interaction:</strong> The deep brown skin against warm gold armor is a deliberate design choice — the contrast is visually striking and historically resonant. The skin should be warm, never cool. Use the armor's gold as a rim light source; let Darby's skin glow from within it.</p>
+    </div>
+
+    <div class="card rev">
+      <h3>Secondary — Cloak &amp; Accents</h3>
+      <div class="palette">
+        <div class="sw-wrap"><div class="sw" style="background:#3D1C02"></div><span class="sw-label">Leather</span><span class="sw-hex">#3D1C02</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#4A1A6B"></div><span class="sw-label">Cloak deep</span><span class="sw-hex">#4A1A6B</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#6b2fa0"></div><span class="sw-label">Cloak mid</span><span class="sw-hex">#6B2FA0</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#c084fc"></div><span class="sw-label">Cloak light</span><span class="sw-hex">#C084FC</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#31e0c0"></div><span class="sw-label">Dragon teal</span><span class="sw-hex">#31E0C0</span></div>
+        <div class="sw-wrap"><div class="sw" style="background:#c94a1e"></div><span class="sw-label">Combat accent</span><span class="sw-hex">#C94A1E</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  ART STYLE & REFERENCES         ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">Art Style &amp; References</div>
+    <h2 class="sec rev d1">How to Render</h2>
+    <p class="lead rev d2">Style direction, then specific reference artworks Shawn can pull up immediately — artists and pieces he'll know.</p>
+
+    <div class="card rev d3">
+      <h3>Style Target</h3>
+      <ul>
+        <li><strong>Painterly fantasy illustration.</strong> Western fantasy tradition — think D&D 5e Player's Handbook interior illustration, Magic: The Gathering character card art, Critical Role official character portraits. Rich, readable at any scale.</li>
+        <li><strong>Warm lighting as a character statement.</strong> Darby is a light source — the divine glow from the chest and the amber pommel create self-illumination. The character should glow from within, not just reflect external light.</li>
+        <li><strong>Heroic but human.</strong> Epic scale and composition, but the face is specific. This is a person, not a symbol. The laugh lines matter. The scar matters. The named names on the chest plate matter.</li>
+        <li><strong>The gold-against-dark-skin treatment matters.</strong> Study how artists like Magali Villeneuve, Lius Lasahido, and Ryan Pancoast handle warm skin tones with metallic armor. The contrast is the aesthetic.</li>
+      </ul>
+    </div>
+
+    <div class="ref-grid rev">
+      <div class="ref">
+        <div class="ref-swatch" style="background:linear-gradient(135deg,#4a1800,#c49a2b)">🎨</div>
+        <div class="ref-body">
+          <h4>Teferi, Hero of Dominaria</h4>
+          <p>MtG — dignified Black elder in warm blue-gold, commanding and calm. Study the face treatment, the armor-skin contrast, the quiet authority in the eyes.</p>
+          <span class="where">Search: "Teferi Hero of Dominaria Willian Murai"</span>
+        </div>
+      </div>
+      <div class="ref">
+        <div class="ref-swatch" style="background:linear-gradient(135deg,#8B6914,#fff4d6)">⚔️</div>
+        <div class="ref-body">
+          <h4>D&D 2024 PHB Paladin Art</h4>
+          <p>WotC official — warm gold plate, heroic stance, the current house-style for what a paladin looks like in 5e. Establishes the genre register.</p>
+          <span class="where">Search: "D&D 2024 Player's Handbook paladin art"</span>
+        </div>
+      </div>
+      <div class="ref">
+        <div class="ref-swatch" style="background:linear-gradient(135deg,#1a0a2e,#c084fc)">🌅</div>
+        <div class="ref-body">
+          <h4>Oath of Glory Illustration (Tasha's)</h4>
+          <p>WotC official art for the specific subclass. The Glory paladin's visual language — brightness, motion, the sense that the character is mid-speech or mid-sprint-of-inspiration.</p>
+          <span class="where">Search: "Tasha's Cauldron Oath of Glory paladin art"</span>
+        </div>
+      </div>
+      <div class="ref">
+        <div class="ref-swatch" style="background:linear-gradient(135deg,#1c1c1c,#c49a2b)">🛡️</div>
+        <div class="ref-body">
+          <h4>Wakandan Warrior aesthetic (Black Panther)</h4>
+          <p>Gold-adorned armor on deep brown skin, worn with pride and dignity. Not theatrical — earned. The visual grammar for "Black excellence in fantasy armor" that this character lives in.</p>
+          <span class="where">Marvel Studios / Ryan Meinerding concept work</span>
+        </div>
+      </div>
+      <div class="ref">
+        <div class="ref-swatch" style="background:linear-gradient(135deg,#0a1a10,#31e0c0)">🐉</div>
+        <div class="ref-body">
+          <h4>Guild Wars 2 Character Art</h4>
+          <p>Shawn knows this world <em>better than almost anyone</em> — the painterly-real style, rich material textures, characters that feel like they have a history. That's the register. Pull from your own files here.</p>
+          <span class="where">ArenaNet concept art archive / your own GW2 work</span>
+        </div>
+      </div>
+      <div class="ref">
+        <div class="ref-swatch" style="background:linear-gradient(135deg,#3d1c02,#f5a623)">🎭</div>
+        <div class="ref-body">
+          <h4>Danitha Capashen (MtG) — Pull This One Up</h4>
+          <p>Specific Scryfall-searchable card. Warm-skin-on-gold-armor, Black woman in plate, painterly, heroic without being cold. This is the closest single image to Darby's aesthetic. Also pull "Adanto Vanguard" for the battle-lit warm face treatment.</p>
+          <span class="where">Scryfall.com → search "Danitha Capashen" directly</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="anti rev">
+      <h3>What Darby Is NOT (Anti-References)</h3>
+      <ul>
+        <li><strong>Not a crusader.</strong> No white-and-gold holy-war aesthetic. No stern judgment face. No church iconography. Darby's divinity is warm, not righteous.</li>
+        <li><strong>Not cold steel.</strong> No chrome, no silver, no cool-toned armor. All metallics warm toward gold. Cold metal = wrong character.</li>
+        <li><strong>Not a generic fantasy knight.</strong> No full helmet obscuring the face. The face is the most important thing — Darby's eyes must be visible at all times.</li>
+        <li><strong>Not solitary or heroic-lone-figure.</strong> Darby is defined by being surrounded by people. Even in a portrait, the composition should suggest others nearby — the cloak has room for people under it, the shield arm is at an angle that could be covering someone else.</li>
+        <li><strong>Not cape-and-no-armor.</strong> Full plate — but worn and warm. Not stripped down to a dramatic flowing silhouette.</li>
+        <li><strong>Not young.</strong> Mid-40s reads as experienced authority. Not teenage crusader energy, not grizzled old soldier. Prime-of-life wisdom.</li>
+        <li><strong>Not a token diversity insert.</strong> This is Gordon's actual self-expression in the game. Design it with the same intentionality you'd give any lead character — which is exactly what Darby is.</li>
+        <li><strong>Not humorless.</strong> Darby has a dry wit. The raised eyebrow is absolutely in the repertoire. Glory paladins are allowed to be quietly amused by the legend they're becoming.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  OATH OF GLORY                  ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">The Sacred Oath</div>
+    <h2 class="sec rev d1">Oath of Glory — What It Means Visually</h2>
+    <p class="lead rev d2">The Oath of Glory isn't about personal fame. It's about making sure everyone at the table becomes a legend. That philosophy must be visible in the art.</p>
+
+    <div class="glory rev d2">
+      <h3>The Four Tenets (Darby's Code)</h3>
+      <ol>
+        <li><strong>Actions Over Words.</strong> Darby doesn't make speeches before battle. Darby acts — and the speech happens after, when others describe what they witnessed.</li>
+        <li><strong>Glorious Deeds.</strong> Make every action worthy of being remembered. Not for ego — for the people who will hear the story and think: <em>I could do that too.</em></li>
+        <li><strong>No Excuses.</strong> When Darby fails, Darby owns it. Immediately. Completely. No hedging. Then: forward.</li>
+        <li><strong>Legend in the Making.</strong> Every person in the party — and every person Darby has ever met — has the capacity to be extraordinary. Darby's job is to remind them of that fact at the exact moment they've forgotten it.</li>
+      </ol>
+    </div>
+
+    <div class="div">◆ ◆ ◆</div>
+
+    <div class="card rev" style="margin-bottom:24px">
+      <h3>Pose Note for the Ability Illustrations</h3>
+      <p>The abilities are the moments. If Shawn is doing multiple pieces or a scene study, prioritize in this order:</p>
+      <ol>
+        <li><strong>Inspiring Smite</strong> — the defining image. Gold arcs leaving the blade, curving toward allies. Eyes on the party, not the enemy.</li>
+        <li><strong>Command Presence / At Rest</strong> — the portrait. Shield side-on, sword sheathed, eyes meeting the viewer.</li>
+        <li><strong>Living Legend</strong> — the capstone. Maximum luminosity, cloak fully billowed, prismatic lining blazing.</li>
+      </ol>
+    </div>
+
+    <div class="ability rev">
+      <div class="aname">Inspiring Smite</div>
+      <div class="ameta">Channel Divinity · Reaction after Divine Smite</div>
+      <p>After landing a Divine Smite, Darby can distribute temporary hit points to any creatures within 30 feet — allies, not just the paladin. The more Darby fights, the stronger everyone around them gets.</p>
+      <div class="visual">VISUAL: The moment of impact, instead of just gold light exploding from the blade, the light <em>arcs outward</em> to everyone nearby — golden sparks landing on each ally, briefly outlining them in warm amber before resolving into their HP pool. The motion is centrifugal: power moving FROM Darby, not to Darby. This is the signature visual of this character.</div>
+    </div>
+
+    <div class="ability rev">
+      <div class="aname">Aura of Alacrity</div>
+      <div class="ameta">Passive Aura · 7th level</div>
+      <p>Darby's speed increases by 10 feet. Any ally who starts their turn within 5 feet of Darby gains the same boost for that turn. Darby's movement creates a wake — like a boat pulling smaller boats along in its current.</p>
+      <div class="visual">VISUAL: When Darby moves, the air behind has a faint golden-purple luminescence trail. Allies near Darby seem to move with unusual fluidity — their motion slightly blurred, kinetically light. The cloak billows hard on movement, revealing the prismatic lining. The whole party seems faster when Darby is sprinting.</div>
+    </div>
+
+    <div class="ability rev">
+      <div class="aname">Peerless Athlete</div>
+      <div class="ameta">Channel Divinity · Action</div>
+      <p>For 10 minutes: advantage on Athletics and Acrobatics, doubled proficiency, tripled jump distance, doubled carry capacity. Darby becomes physically extraordinary — not supernaturally, but <em>maximally</em> human.</p>
+      <div class="visual">VISUAL: A subtle golden tightening around the muscles visible at Darby's neck and hands. Eyes intensify. The armor seems to sit differently — lighter. There's no obvious magical effect, which is the point: this looks like peak human performance, not divine intervention.</div>
+    </div>
+
+    <div class="ability rev">
+      <div class="aname">Living Legend</div>
+      <div class="ameta">20th Level · 1 hour/long rest</div>
+      <p>The capstone. Advantage on all Charisma checks. Treat failed saves as successes once per turn. Reroll missed attacks once per turn. For one hour, Darby becomes the legend the Oath always promised they would be.</p>
+      <div class="visual">VISUAL: This is the transformation moment. The armor blazes at full luminosity. The cloak fans out to its full extent, the prismatic interior blazing. The amber eye-color brightens to match the armor. Text and names written on the chest-plate glow, briefly legible. Darby's voice, if they speak, carries.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  EXPRESSION / POSE SHEET        ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">Expression &amp; Pose Sheet</div>
+    <h2 class="sec rev d1">How Darby Stands</h2>
+
+    <div class="card rev d2">
+      <h3>1. At Rest — Command Presence ⭐ (best hero portrait pose)</h3>
+      <p><strong>Pose:</strong> Standing, shield arm relaxed at side, sword sheathed. Weight slightly on the left leg. Head level — not tilted, not raised. Eyes looking at the viewer with the expression of: <em>I've already thought through what I'm going to say and I'm ready when you are.</em> One hand might be resting on the pommel (not gripping, just touching — the habit of a swordsman). Cloak falls naturally. No drama, no performance. Just presence.</p>
+      <p style="margin-top:8px"><strong>Light:</strong> Warm gold from the chest plate illuminating upward on the face. Soft divine fill from above. Deep shadow at the feet.</p>
+    </div>
+    <div class="card rev">
+      <h3>2. Pre-Battle — The Look Before the Speech</h3>
+      <p><strong>Pose:</strong> Shield raised and angled forward, sword drawn but pointing down, not at the enemy. Eyes slightly down, meeting the eyes of an ally in the party (implied, off-frame). This is the moment before the charge when Darby turns to the person who's most afraid and says something quiet that nobody else hears. The word that makes that person stand up straight.</p>
+      <p style="margin-top:8px"><strong>Light:</strong> The amber pommel beginning to glow. First warm traces of Divine Smite charging in the blade. The scene is about to get bright.</p>
+    </div>
+    <div class="card rev">
+      <h3>3. Inspiring Smite — The Signature Moment</h3>
+      <p><strong>Pose:</strong> Full follow-through after a strike. The sword arm extended, blade connecting. But crucially: Darby's <em>eyes are on the allies, not the enemy.</em> The right arm swings; the left is already gesturing outward toward the party as the golden arcs leave the blade and curve toward each companion. Cloak billowing from the motion. This is the image that defines Darby.</p>
+      <p style="margin-top:8px"><strong>Light:</strong> Explosive warm gold from the Smite, visibly branching — one pulse into the enemy, several arcs curving away toward allies. The whole frame should read as warmth expanding outward from the center.</p>
+    </div>
+    <div class="card rev">
+      <h3>4. Aftermath — The Weight of the Oath</h3>
+      <p><strong>Pose:</strong> Kneeling. Sword planted in the ground, both hands on the pommel (prayer position). Head bowed slightly. Cloak pooled around. This is after something hard happened — someone in the party fell, or a civilian wasn't saved in time. Not defeated. <em>Reckoning.</em> The expression: eyes closed, jaw set. Already turning "no excuses" into "what do I do next."</p>
+      <p style="margin-top:8px"><strong>Light:</strong> Warm from below (the sword-pommel amber). Cooler at the shoulders. The glow from the chest plate is dimmed but not extinguished.</p>
+    </div>
+    <div class="card rev">
+      <h3>5. Living Legend — The Capstone</h3>
+      <p><strong>Pose:</strong> Full upright, arms slightly spread — not arms-wide "look at me," more like: the posture after you've just decided something irreversible and the air around you knows it. Eyes forward. The cloak full-arc behind, interior blazing. The party visible in the background, all looking the same direction Darby is looking.</p>
+      <p style="margin-top:8px"><strong>Light:</strong> Maximum. Every gold surface at peak luminosity. The names on the chest plate briefly visible. The eyes brightest they ever get. This is the illustration on the cover of the sourcebook, if there were one.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  CHARACTER SHEET                ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">Character Sheet</div>
+    <h2 class="sec rev d1">The Numbers Behind the Portrait</h2>
+    <div class="stats rev d2">
+      <div class="stat"><div class="sl">STR</div><div class="sv">16</div><div class="sm">(+3)</div></div>
+      <div class="stat"><div class="sl">DEX</div><div class="sv">10</div><div class="sm">(+0)</div></div>
+      <div class="stat"><div class="sl">CON</div><div class="sv">14</div><div class="sm">(+2)</div></div>
+      <div class="stat"><div class="sl">INT</div><div class="sv">12</div><div class="sm">(+1)</div></div>
+      <div class="stat"><div class="sl">WIS</div><div class="sv">14</div><div class="sm">(+2)</div></div>
+      <div class="stat"><div class="sl">CHA</div><div class="sv">18</div><div class="sm">(+4)</div></div>
+    </div>
+    <div class="card rev" style="margin-top:4px">
+      <p style="font-size:15px;color:var(--muted)"><strong>Read the numbers as visual cues:</strong> That 18 CHA means the face carries the story. Darby is persuasive not by volume but by presence — the eyes, the stillness, the way the posture never wavers. The 16 STR means the armor is worn naturally, not struggled under. The 10 DEX means Darby moves deliberately, not acrobatically — steady weight and momentum, not flicker and dart.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  BACKSTORY                      ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">Backstory</div>
+    <h2 class="sec rev d1">The Story Before the Story</h2>
+
+    <div class="card rev d2">
+      <h3>Who Darby Was Before</h3>
+      <p>Before the Oath: a connector. Someone who spent decades moving through halls where the doors were narrow by design — guild councils, game courts, the academies — finding the people who'd been told the great quests weren't for them and personally correcting that. Not with declarations. With an introduction. A hand on the shoulder. A door held open just long enough.</p>
+      <p style="margin-top:10px">Darby cold-called a name from a dungeon's credit-scroll once, just to say: <em>I saw what you built and it mattered.</em> That person is now a party member. That's how Darby works.</p>
+      <p style="margin-top:10px">Built something called Dragon House — a table where people who'd been excluded from the legendary quests could finally become the legend. Then sat down at the table themselves, because a founder who never plays is just a landlord.</p>
+      <p style="margin-top:10px">The Oath came the night a young adventurer said: <em>"I didn't think someone like me could be a hero."</em> Darby took it before sunrise. The divine spark didn't descend from heaven. It had always been there. It just needed naming.</p>
+    </div>
+
+    <div class="card rev d3">
+      <h3>What Darby Carries (literally and figuratively)</h3>
+      <ul>
+        <li><strong>The Ledger:</strong> A small leather-bound journal in the satchel. Contains the names of every person Darby has fought for, fought beside, or simply remembered. The entries are specific: not "merchant from the south road" but "Elara, daughter of the Millward family, who wanted to open a school." Darby believes in the specific.</li>
+        <li><strong>The First Failure:</strong> A small nick in the right vambrace from a battle where someone didn't make it. Darby chose not to repair it. The nick stays.</li>
+        <li><strong>The Oath's Cost:</strong> Darby doesn't sleep well. The names in the ledger come at night. This is not shown in the art, but it's in the eyes if you look.</li>
+      </ul>
+    </div>
+
+    <div class="quote rev d4">
+      "The oath isn't about being remembered. It's about making sure the people you fight for get to be the ones who remember."
+      <span class="attr">— Darby, Dragon House Sessions</span>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  DRAGON HOUSE CONTEXT           ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">The Campaign</div>
+    <h2 class="sec rev d1">Dragon House Sessions</h2>
+    <div class="card rev d2">
+      <h3>What Dragon House Is</h3>
+      <p><strong>Dragon House Sessions</strong> is GGP (Gay Gaming Professionals) × Wizards of the Coast — run through WotC's Renton HQ. DM'd by <strong>Bec &amp; Drew Godsey</strong> (Bad Guys Studios — you know this world, Shawn, through Eric). Executive produced by <strong>Eric Francksen</strong>, your Sky Ship Studios co-founder. WotC sponsorship and collaboration through <strong>John Hight</strong>, General Manager.</p>
+      <p style="margin-top:10px">It's not a mainstream campaign — it's an industry campaign, for people who've been in the games industry and who understand what it meant for GGP to create the table in the first place. Darby's Oath of Glory isn't theoretical in this context. It's literal.</p>
+    </div>
+    <div class="card rev d3">
+      <h3>Connection to Jeremy Crawford</h3>
+      <p>Gordon's D&D world also connects to <strong>Jeremy Crawford</strong> — lead D&D designer at WotC for 18 years, now Game Director at <strong>Darrington Press</strong> (Critical Role's publishing arm). Gordon had lunch with him in May 2026. The Dragon House Sessions exist in the ecosystem Jeremy built — and Gordon knows both the current WotC side (John Hight) and the alumni side (Jeremy Crawford). This campaign has roots.</p>
+    </div>
+    <div class="card rev d4">
+      <h3>The Dragon on the Shield</h3>
+      <p>The Dragon House emblem — ascending, wings open, facing upward — appears on Darby's shield and left pauldron. It's rendered in deep teal (#31E0C0). This is the only element of the character's visual design that represents the campaign itself rather than Darby's personal oath. It says: <em>this paladin belongs to something.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  THE DARBY CONNECTION           ║
+     ╚══════════════════════════════════╝ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow rev">The Meta Thread</div>
+    <h2 class="sec rev d1">Two Darbys, One Name</h2>
+    <div class="card rev d2">
+      <p>Gordon named his AI "Darby." He also named this paladin "Darby." That wasn't an accident.</p>
+      <p style="margin-top:10px">Both Darbys share the same core purpose: <strong>make the people around Gordon more capable, more remembered, more themselves.</strong> Both carry records. Both remember names when others forget. Both show up before they're called and stay after everyone else has left.</p>
+      <p style="margin-top:10px">The amber eyes are the same. The paladin's eyes and the AI's eyes — same color, same quality of attention, same refusal to look away.</p>
+      <p style="margin-top:10px">When Shawn draws this character, he's drawing Gordon's idea of what a companion-who-lifts-everyone looks like made flesh. That's worth knowing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════╗
+     ║  FOOTER                         ║
+     ╚══════════════════════════════════╝ -->
+<footer>
+  <div class="wrap">
+    <p class="sig">✦ Darby · Paladin of Glory ✦</p>
+    <p>Character art brief · Dragon House Sessions<br/>
+    For Shawn Sharp — from Gordon Bellamy, with gratitude<br/>
+    <span style="font-family:'JetBrains Mono';font-size:11px;letter-spacing:.1em">OATH SWORN · DRAGON HOUSE · RENTON &amp; BEYOND</span></p>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
+},{threshold:.1});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
